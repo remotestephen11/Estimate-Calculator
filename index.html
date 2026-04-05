@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>See What Your Space Could Earn</title>
+  <meta
+    name="description"
+    content="Estimate monthly earnings for office, retail, warehouse, storage, mixed-use, and other commercial spaces."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="ecswe-page">
+    <section class="ecswe-section" id="ecswe-calc" aria-labelledby="ecswe-title">
+      <div class="ecswe-shell">
+        <div class="ecswe-intro">
+          <p class="ecswe-eyebrow">Revenue Estimate</p>
+          <h1 class="ecswe-title" id="ecswe-title">See What Your Space Could Earn</h1>
+          <p class="ecswe-subtext">
+            Get a fast, polished estimate based on your property details and location. Enter a few
+            inputs to see the opportunity clearly.
+          </p>
+        </div>
+
+        <div class="ecswe-grid">
+          <div class="ecswe-form-card">
+            <form class="ecswe-form" id="ecswe-form" novalidate>
+              <div class="ecswe-field">
+                <label for="ecswe-square-footage">Square Footage <span aria-hidden="true">*</span></label>
+                <input type="number" id="ecswe-square-footage" name="square_footage" min="0" step="1" required>
+              </div>
+
+              <div class="ecswe-field">
+                <label for="ecswe-property-type">Property Type</label>
+                <div class="ecswe-select-wrap">
+                  <select id="ecswe-property-type" name="property_type">
+                    <option value="">Select property type</option>
+                    <option value="office-space">Office Space</option>
+                    <option value="retail-space">Retail Space</option>
+                    <option value="warehouse-industrial">Warehouse / Industrial</option>
+                    <option value="storage-facility-existing">Storage Facility (existing)</option>
+                    <option value="mixed-use-building">Mixed-Use Building</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="ecswe-field">
+                <label for="ecswe-location">City or ZIP</label>
+                <input type="text" id="ecswe-location" name="location">
+              </div>
+
+              <div class="ecswe-field">
+                <label for="ecswe-email">Email <span class="ecswe-optional">(optional)</span></label>
+                <input type="email" id="ecswe-email" name="email">
+              </div>
+
+              <div class="ecswe-actions">
+                <button type="submit" class="ecswe-button ecswe-button-primary" id="ecswe-calculate-trigger">
+                  Calculate My Earnings
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <aside
+            class="ecswe-result-card ecswe-is-inactive"
+            id="ecswe-result-panel"
+            aria-live="polite"
+            aria-labelledby="ecswe-result-title"
+          >
+            <div class="ecswe-result-head">
+              <p class="ecswe-result-kicker">Estimate Summary</p>
+              <h2 class="ecswe-result-title" id="ecswe-result-title">Your earning potential appears here</h2>
+              <p class="ecswe-result-copy">
+                Complete the form to unlock a tailored estimate and next-step recommendation.
+              </p>
+            </div>
+
+            <div class="ecswe-result-state" id="ecswe-result-state" hidden>
+              <div class="ecswe-result-figure-wrap">
+                <p class="ecswe-result-label">Estimated Monthly Earnings</p>
+                <div class="ecswe-result-figure" id="ecswe-result-amount">$0</div>
+              </div>
+
+              <div class="ecswe-result-meta">
+                <p class="ecswe-result-note" id="ecswe-result-support">
+                  This estimate is directional only. Actual earnings may vary based on location,
+                  property condition, market demand, operating setup, and lease structure.
+                </p>
+              </div>
+
+              <div class="ecswe-result-actions">
+                <a
+                  href="#list-my-space"
+                  class="ecswe-button ecswe-button-secondary"
+                  id="ecswe-list-space-cta"
+                  data-popup-ready="true"
+                >
+                  List My Space Now
+                </a>
+              </div>
+            </div>
+
+            <div class="ecswe-result-idle" id="ecswe-result-idle">
+              <div class="ecswe-result-placeholder" aria-hidden="true"></div>
+              <p class="ecswe-result-disclaimer">
+                This estimate is for planning purposes only and does not guarantee pricing,
+                occupancy, or future performance.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
